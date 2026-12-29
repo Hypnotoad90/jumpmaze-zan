@@ -94,6 +94,7 @@ function void Scoreboard_UpdateTeam(int player, int points) {
 		string = StrParam(i: points);
 	}
 	SetCustomPlayerValue("JmPoints", player, string);
+	SetCustomPlayerValue("JmTics", player, JRT_MAX_POINTS - points);
 }
 
 function void Scoreboard_UpdateJmRunBest(int player, int finish_time) {

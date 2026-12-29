@@ -1,9 +1,3 @@
-// Stuff to do, if the features get added:
-// sorting, using JmTics column (which is ugly, but can't currently be sorted on when disabled...)
-// hiding/showing columns at runtime, so columns are always visible based on mode, instead of just showing up when data is set
-// 	(also allows using non-string column types for stuff like team points)
-// Also, Survival Maze support would be nice, but who cares.
-
 Column "JmSoloTime"
 {
 	DisplayName = "Time"
@@ -64,7 +58,7 @@ CompositeColumn "JmPB"
 	Alignment = Left
 }
 
-// Internal. Hopefully we can use this for sorting...
+// Super secret hidden column for sorting
 Column "JmTics"
 {
 	AddFlag ALWAYSUSESHORTESTWIDTH
@@ -180,5 +174,5 @@ Scoreboard
 	}
 
 	ColumnOrder = "JmTics", "JmPB", "Index", "ReadyToGoAndStatusIcons", "CountryFlag", "Player", "Vote", "JmSoloTime", "JmRunCurrent", "JmRunBest", "JmPoints", "Kills", "Damage", "Deaths", "Lives", "Secrets", "Time", "Ping"
-	RankOrder = "JmTics", "JmPoints"
+	RankOrder = "JmTics"
 }
